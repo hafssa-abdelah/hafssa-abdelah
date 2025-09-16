@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 Hi, I’m Hafssa
 
-<!--
-**hafssa-abdelah/hafssa-abdelah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌐 Cloud Engineering & Networking  
+🐧 Learning Linux | AWS | Git | DevOps Tools  
+💻 Building hands-on projects  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Current Focus
+- Linux administration & scripting  
+- AWS fundamentals  
+- Networking basics  
+
+### 📂 Projects
+Check out my repos for scripts, notes, and cloud projects 🚀
